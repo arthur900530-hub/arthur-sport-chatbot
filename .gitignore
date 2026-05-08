@@ -1,0 +1,20 @@
+node_modules
+dist
+dist-ssr
+.vite
+
+# env
+.env
+.env.*.local
+
+# vercel
+.vercel
+
+# editor
+.DS_Store
+*.log
+.idea
+.vscode
+
+# typescript
+*.tsbuildinfo
